@@ -81,7 +81,7 @@
     "assemblyai": "^4.19.0",
     "autoprefixer": "^10.4.22",
     "bcryptjs": "^3.0.3",
-    "better-auth": "^1.4.6",
+    "better-auth": "^1.4.9",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "date-fns": "^4.1.0",
